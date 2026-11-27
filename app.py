@@ -85,14 +85,14 @@ if name:
         if antwort == "ja":
             st.write("Es besteht Handlungsbedarf.")
             # Prüfen, wer die aufgabe erledigen soll
-            antwort2 = st.radio("Muss du diese aufgabe selbst erledigen? ", ["ja", "nein"], index=None)
+            antwort2 = st.radio("Muss du diese Aufgabe selbst erledigen? ", ["ja", "nein"], index=None)
             if antwort2 == "ja":
                 st.write("Du bist für diese Aufgabe verantwortlich.")
 
                 # zeitpunkt der aufgabe klären
-                antwort3 = st.radio("Musst du diese aufgabe diese Woche erledigen? ", ["ja", "nein"], index=None)
+                antwort3 = st.radio("Musst du diese Aufgabe diese Woche erledigen? ", ["ja", "nein"], index=None)
                 if antwort3 == "ja":
-                    st.write("Die aufgabe steht zeitnah an.")
+                    st.write("Die Aufgabe steht zeitnah an.")
 
                     # Prüfen, ob die Aufgabe ein Projekt ist
                     antwort5 = st.radio("Besteht die Aufgabe aus meheren schritten? ", ["ja", "nein"], index=None)
@@ -111,7 +111,7 @@ if name:
                             st.write("Dein Projekt:", aufgabe)
                             st.write("Dein nächster schritt:", naechster_schritt)
 
-                            st.subheader("Dein kopf ist jetzt ein stück freier!")
+                            st.subheader("Dein Kopf ist jetzt ein stück freier!")
 
                             st.write("Du hast dein Projekt in eine konkrete Handlung übersetzt.")
                             st.write("kläre jetzt deinen nächsten Schritt mit Task Compass.")
@@ -119,7 +119,7 @@ if name:
                         st.write("Es handelt sich um eine einzelne Aufgabe.")
 
                         # Die 2-Minuten_Regel
-                        antwort6 = st.radio("Kannst du die aufgabe inmaximal 2 minuten erledigen? ", ["ja", "nein"], index=None)
+                        antwort6 = st.radio("Kannst du die Aufgabe in maximal 2 minuten erledigen? ", ["ja", "nein"], index=None)
 
                         if antwort6 == "ja":
                             st.write("Erledige die Aufgabe sofort!")
@@ -137,7 +137,7 @@ if name:
                         st.write("Trage die Aufgabe in deinen Kalender ein.")
                     elif antwort4 == "nein":
                         st.write("Liste: Irgendwann / Vielleicht")
-                        st.write("du kannst später auf diese Aufgabe zurückkommen.")
+                        st.write("Du kannst später auf diese Aufgabe zurückkommen.")
             elif antwort2 == "nein":
                 st.write("Du kannst diese Aufgabe delegieren.")
                 st.write("Liste: Warten auf")
